@@ -1,0 +1,27 @@
+<resources>
+    <string name="app_name">TODO Task App</string>
+    <string name="apply">Apply</string>
+    <string-array name="category">
+        <item>Educational</item>
+        <item>Luxury</item>
+        <item>Home</item>
+        <item>Shopping</item>
+    </string-array>
+
+    <string-array name="priority">
+        <item>high</item>
+        <item>medium</item>
+        <item>low </item>
+    </string-array>
+    <string-array name="status">
+        <item>ALL</item>
+        <item>PENDING</item>
+        <item>COMPLETED</item>
+    </string-array>
+
+    <string-array name="sorting">
+        <item>DEFAULT</item>
+        <item>ACCENDING</item>
+        <item>DECENDING</item>
+    </string-array>
+</resources>

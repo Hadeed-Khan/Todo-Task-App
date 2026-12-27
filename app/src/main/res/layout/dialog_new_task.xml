@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:padding="20dp"
+    android:layout_height="match_parent">
+
+
+    <EditText
+        android:maxLines="1"
+        android:paddingHorizontal="15dp"
+        android:hint="Title"
+        android:background="@drawable/input_bg"
+        app:layout_constraintTop_toTopOf="parent"
+        android:imeOptions="actionNext"
+        android:inputType="text"
+        android:id="@+id/titleET"
+        android:layout_width="match_parent"
+        android:layout_height="50dp"/>
+
+    <EditText
+        android:minHeight="50dp"
+        android:layout_marginTop="10dp"
+        android:paddingHorizontal="15dp"
+        android:hint="Description"
+        android:background="@drawable/input_bg"
+        app:layout_constraintTop_toBottomOf="@id/titleET"
+        android:id="@+id/descriptionET"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"/>
+
+    <Spinner
+        android:background="@drawable/input_bg"
+        android:layout_marginTop="10dp"
+        android:entries="@array/category"
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:id="@+id/spinnerCategory"
+        app:layout_constraintTop_toBottomOf="@+id/descriptionET"
+
+        />
+
+    <Spinner
+        android:layout_marginTop="10dp"
+        android:entries="@array/priority"
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:id="@+id/spinnerPriority"
+        android:background="@drawable/input_bg"
+        app:layout_constraintTop_toBottomOf="@+id/spinnerCategory"
+        />
+
+    <CheckBox
+        android:id="@+id/statusCB"
+        android:layout_marginTop="10dp"
+        android:text="completed"
+        app:layout_constraintStart_toStartOf="parent"
+        android:layout_width="match_parent"
+        android:layout_height="30dp"
+        app:layout_constraintTop_toBottomOf="@+id/spinnerPriority"
+        />
+
+    <Button
+        android:layout_marginTop="10dp"
+        android:id="@+id/dateBT"
+        app:layout_constraintStart_toStartOf="parent"
+        android:text="Select Date"
+        app:layout_constraintTop_toBottomOf="@id/statusCB"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"/>
+
+
+    <DatePicker
+        android:visibility="gone"
+        android:id="@+id/datePicker"
+        android:layout_marginTop="10dp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:calendarViewShown="false"
+        android:datePickerMode="spinner"
+        app:layout_constraintTop_toBottomOf="@id/dateBT"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"/>
+
+
+    <Button
+        android:id="@+id/addBT"
+        android:layout_marginTop="10dp"
+        android:text="Add Task"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/datePicker"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"/>
+
+    <Button
+        android:layout_marginEnd="15dp"
+        android:id="@+id/cancelBT"
+        android:layout_marginTop="10dp"
+        android:text="Cancel"
+        app:layout_constraintEnd_toStartOf="@id/addBT"
+        app:layout_constraintTop_toBottomOf="@id/datePicker"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"/>
+</androidx.constraintlayout.widget.ConstraintLayout>
